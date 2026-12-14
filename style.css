@@ -1,325 +1,225 @@
 
-/* =================================
-   ROYAL CROWN BOUTIQUE
-   Modern Colorful Fashion Design
-================================= */
 
-/* 1. GENERAL SETTINGS */
-
+/* GENERAL STYLING */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 html {
     scroll-behavior: smooth;
 }
+
 body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background-color: #fffafc;
-    color: #292238;
+    font-family: Arial, sans-serif;
+    background: #fffaf5;
+    color: #292333;
     line-height: 1.6;
 }
-/* 2. NAVIGATION BAR */
+
+/* NAVIGATION BAR */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 7%;
-    background-color: #ffffff;
-    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    flex-wrap: wrap;
+    gap: 15px;
 }
+
 .logo {
     font-size: 23px;
-    font-weight: 800;
-    color: #702b80;
-    letter-spacing: 1px;
+    font-weight: bold;
+    color: #6425a5;
 }
+
 .logo span {
     display: block;
     font-size: 12px;
     letter-spacing: 5px;
-    color: #e85d91;
+    color: #ed7b35;
 }
+
 nav {
     display: flex;
     gap: 25px;
+    flex-wrap: wrap;
 }
+
 nav a {
     text-decoration: none;
-    color: #292238;
-    font-weight: 600;
-    transition: 0.3s;
-}
-nav a:hover {
-    color: #e34e91;
-}
-.cart-link {
-    text-decoration: none;
-    background: #702b80;
-    color: white;
-    padding: 11px 20px;
-    border-radius: 25px;
+    color: #292333;
     font-weight: bold;
-    transition: 0.3s;
 }
-.cart-link:hover {
-    background: #e34e91;
-    transform: translateY(-2px);
+
+nav a:hover {
+    color: #ed7b35;
 }
-/* 3. HOMEPAGE HERO SECTION */
+
+.cart-link {
+    background: #6425a5;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* HOMEPAGE BANNER */
 .hero {
-    min-height: 570px;
+    min-height: 500px;
     display: flex;
     align-items: center;
-    padding: 80px 9%;
-    background:
-        radial-gradient(circle at 85% 25%, #ffb6d1 0, transparent 30%),
-        linear-gradient(120deg, #702b80, #b74491, #f17c9f);
-    color: white;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #f9c6b5, #d9b9f5, #fce5a8);
 }
+
 .hero-content {
     max-width: 650px;
 }
+
 .hero-content > p:first-child {
+    color: #6425a5;
     font-weight: bold;
-    letter-spacing: 4px;
-    margin-bottom: 20px;
+    letter-spacing: 3px;
 }
+
 .hero h1 {
-    font-size: 55px;
+    font-size: 52px;
     line-height: 1.2;
-    margin-bottom: 20px;
+    margin: 20px 0;
 }
+
 .hero h1 span {
     display: block;
-    color: #ffe19b;
+    color: #6425a5;
 }
-.hero-content > p:nth-of-type(2) {
-    font-size: 18px;
-    margin-bottom: 30px;
-}
+
 .shop-button {
     display: inline-block;
-    background: #ffffff;
-    color: #702b80;
-    padding: 14px 30px;
-    border-radius: 30px;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #6425a5;
+    color: white;
     text-decoration: none;
+    border-radius: 30px;
     font-weight: bold;
-    transition: 0.3s;
 }
+
 .shop-button:hover {
-    background: #ffe19b;
-    transform: translateY(-4px);
+    background: #ed7b35;
 }
-/* 4. ABOUT SECTION */
-#about {
-    padding: 85px 10%;
+
+/* GENERAL SECTIONS */
+section:not(.hero) {
+    padding: 70px 8%;
+}
+
+section h2 {
     text-align: center;
-    background: #ffffff;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #6425a5;
 }
-#about h2,
-#products h2,
-#cart h2,
-#contact h2 {
-    font-size: 34px;
-    color: #702b80;
-    margin-bottom: 20px;
-}
+
+/* ABOUT */
 #about p {
     max-width: 750px;
     margin: auto;
-    font-size: 17px;
-    color: #666;
-}
-/* 5. PRODUCTS SECTION */
-#products {
-    padding: 80px 7%;
     text-align: center;
-    background: #fff4f8;
+    font-size: 18px;
 }
+
+/* PRODUCT CATEGORIES */
 .categories {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-    margin: 40px 0 70px;
+    gap: 25px;
 }
+
 .category {
-    padding: 55px 25px;
+    padding: 55px 20px;
+    text-align: center;
+    background: #f4e5ff;
     border-radius: 18px;
-    background: linear-gradient(135deg, #702b80, #e85d91);
-    color: white;
-    transition: 0.3s;
 }
+
 .category:nth-child(2) {
-    background: linear-gradient(135deg, #263d72, #6589c9);
+    background: #ffe8d6;
 }
-.category:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
-}
+
 .category h3 {
-    font-size: 25px;
+    font-size: 24px;
     margin-bottom: 10px;
 }
-/* FEATURED PRODUCTS */
-#product-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    margin-top: 35px;
-    text-align: left;
-}
-.product-card {
-    background: white;
-    padding: 20px;
-    border-radius: 15px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
-    transition: 0.3s;
-}
-.product-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
-}
-.product-card img {
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-.product-card h3 {
-    margin: 15px 0 8px;
-    color: #702b80;
-}
-.product-card p {
-    margin-bottom: 12px;
-}
-.product-card button {
-    background: #702b80;
-    color: white;
-    border: none;
-    padding: 11px 20px;
-    border-radius: 25px;
-    cursor: pointer;
-    font-weight: bold;
-}
-.product-card button:hover {
-    background: #e34e91;
-}
-/* 6. SHOPPING CART */
+
+/* SHOPPING CART */
 #cart {
-    padding: 80px 10%;
+    background: #f4e5ff;
     text-align: center;
-    background: white;
 }
+
 #cart-items {
-    margin: 25px auto;
-    padding: 25px;
-    max-width: 750px;
-    background: #fff4f8;
-    border-radius: 12px;
+    margin: 20px 0;
 }
-#cart p {
-    font-size: 20px;
-    font-weight: bold;
-    color: #702b80;
-}
-/* 7. CONTACT SECTION */
-#contact {
-    padding: 80px 10%;
-    text-align: center;
-    background: #f9eaf2;
-}
+
+/* CONTACT */
 #contact form {
+    max-width: 550px;
+    margin: auto;
     display: flex;
     flex-direction: column;
     gap: 15px;
-    max-width: 550px;
-    margin: 30px auto 0;
 }
+
 #contact input,
 #contact textarea {
-    width: 100%;
     padding: 15px;
-    border: 1px solid #e3c6d7;
-    border-radius: 10px;
-    font-size: 15px;
-    font-family: inherit;
-    outline: none;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
 }
-#contact input:focus,
-#contact textarea:focus {
-    border-color: #702b80;
-}
+
 #contact textarea {
-    min-height: 130px;
-    resize: vertical;
+    min-height: 120px;
 }
+
 #contact button {
     padding: 15px;
+    background: #6425a5;
+    color: white;
     border: none;
-    border-radius: 30px;
-    background: #702b80;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
+    border-radius: 8px;
     cursor: pointer;
-    transition: 0.3s;
+    font-size: 16px;
 }
-#contact button:hover {
-    background: #e34e91;
-}
-/* 8. FOOTER */
+
+/* FOOTER */
 footer {
-    padding: 35px 15px;
-    text-align: center;
-    background: #292238;
+    background: #292333;
     color: white;
+    text-align: center;
+    padding: 35px;
 }
-footer h3 {
-    color: #ffb6d1;
-    margin-bottom: 10px;
-}
-/* 9. RESPONSIVE DESIGN */
+
+/* MOBILE RESPONSIVENESS */
 @media (max-width: 768px) {
     header {
         flex-direction: column;
-        gap: 18px;
     }
+
     nav {
-        flex-wrap: wrap;
         justify-content: center;
         gap: 15px;
     }
-    .hero {
-        min-height: 450px;
-        padding: 60px 7%;
-    }
+
     .hero h1 {
-        font-size: 38px;
+        font-size: 36px;
     }
+
     .categories {
         grid-template-columns: 1fr;
-    }
-    #product-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-@media (max-width: 480px) {
-    .hero h1 {
-        font-size: 32px;
-    }
-    #product-list {
-        grid-template-columns: 1fr;
-    }
-    #about h2,
-    #products h2,
-    #cart h2,
-    #contact h2 {
-        font-size: 27px;
     }
 }
